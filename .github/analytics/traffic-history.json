@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "collectionStartedAt": "2026-10-24T06:43:57.116372+00:00",
-  "lastSuccessfulUpdate": "2026-12-08T10:58:08.093302+00:00",
+  "lastSuccessfulUpdate": "2026-12-08T13:38:10.638848+00:00",
   "lastUpdateStatus": "success",
   "notes": "Daily buckets follow GitHub API UTC 24h reporting periods. Summing daily uniques across multiple days does not equal distinct individuals across the period.",
   "daily": {
@@ -325,98 +325,98 @@
       "uniqueCloners": 3,
       "views": 1,
       "uniqueVisitors": 1,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-11-25": {
       "clones": 10,
       "uniqueCloners": 6,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-11-26": {
       "clones": 17,
       "uniqueCloners": 9,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-11-27": {
       "clones": 9,
       "uniqueCloners": 4,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-11-28": {
       "clones": 39,
       "uniqueCloners": 21,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-11-29": {
       "clones": 2,
       "uniqueCloners": 1,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-11-30": {
       "clones": 7,
       "uniqueCloners": 5,
       "views": 26,
       "uniqueVisitors": 1,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-12-01": {
       "clones": 6,
       "uniqueCloners": 4,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-12-02": {
       "clones": 31,
       "uniqueCloners": 20,
       "views": 1,
       "uniqueVisitors": 1,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-12-03": {
       "clones": 3,
       "uniqueCloners": 3,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-12-04": {
       "clones": 23,
       "uniqueCloners": 14,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-12-05": {
       "clones": 23,
       "uniqueCloners": 14,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-12-06": {
       "clones": 2,
       "uniqueCloners": 1,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     },
     "2026-12-07": {
       "clones": 16,
       "uniqueCloners": 9,
       "views": 0,
       "uniqueVisitors": 0,
-      "collectedAt": "2026-12-08T10:58:08.093302+00:00"
+      "collectedAt": "2026-12-08T13:38:10.638848+00:00"
     }
   }
 }
